@@ -1,0 +1,19 @@
+/* ===== GLOBAL RESET ONLY ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f172a; /* dark base */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI";
+}
+
+/* Remove default button/input outlines */
+button,
+input,
+select {
+  outline: none;
+  font-family: inherit;
+}
